@@ -1,12 +1,12 @@
 # igris - Portfolio
 ## 1. Definizione prodotto
-Bank accounts -> Conti correnti, saldo, movimenti 
-Transazioni -> Entrate, uscite, trasferimenti
-Carte di Credito -> Carte, spese, saldo, scadenze, pagamenti
-Prestiti -> Prestiti, debito residuo, rate, interessi
-Mutuo -> Mutui, piano di ammortamento, rate
-Conti di investimento -> Conti broker, holdings, operazioni e valutazioni
-Impostazioni -> Valuta, preferenze, categorie e configurazioni
+- Bank accounts -> Conti correnti, saldo, movimenti
+- Transazioni -> Entrate, uscite, trasferimenti
+- Carte di Credito -> Carte, spese, saldo, scadenze, pagamenti
+- Prestiti -> Prestiti, debito residuo, rate, interessi
+- Mutuo -> Mutui, piano di ammortamento, rate
+- Conti di investimento -> Conti broker, holdings, operazioni e valutazioni
+- Impostazioni -> Valuta, preferenze, categorie e configurazioni
 
 ## 2. Requisiti Funzionali 
 #### A. User & Authentication
