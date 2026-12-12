@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+import com.igris.portfolio.constants.TransactionType;
+
 @Entity
 @Table(name = "Transaction")
 public class Transaction {

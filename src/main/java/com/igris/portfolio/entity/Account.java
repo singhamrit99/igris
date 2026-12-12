@@ -5,6 +5,8 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import com.igris.portfolio.constants.AccountStatus;
+
 @Entity
 @Table(name = "Account")
 public class Account {
