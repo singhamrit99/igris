@@ -3,7 +3,7 @@ spring:
     name: igris-portfolio
 
   datasource:
-    url: jdbc:mysql://sql7.freesqldatabase.com
+    url: jdbc:mysql://sql7.freesqldatabase.com:3306/sql7842291
     username: ${DB_USERNAME:sql7842291}
     password: ${DB_PASSWORD:YmiKsjCilS}
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -14,6 +14,7 @@ spring:
     show-sql: true
     properties:
       hibernate:
+        physical_naming_strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
         format_sql: true
 
   sql:
@@ -21,4 +22,4 @@ spring:
       mode: never
 
 server:
-  port: 3306
+  port: 8080
