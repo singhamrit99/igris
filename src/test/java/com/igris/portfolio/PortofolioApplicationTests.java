@@ -1,10 +1,10 @@
-package com.igris.portofolio;
+package com.igris.portfolio;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class PortofolioApplicationTests {
+class PortfolioApplicationTests {
 
 	@Test
 	void contextLoads() {
