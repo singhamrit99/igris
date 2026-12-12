@@ -1,3 +1,24 @@
 spring:
   application:
-    name: portfolio
+    name: igris-portfolio
+
+  datasource:
+    url: jdbc:mysql://sql7.freesqldatabase.com
+    username: ${DB_USERNAME:sql7842291}
+    password: ${DB_PASSWORD:YmiKsjCilS}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  sql:
+    init:
+      mode: never
+
+server:
+  port: 3306
